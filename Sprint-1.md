@@ -114,9 +114,12 @@ KEY `name` (`name`) USING BTREE
 
 ### User Interface Files
 
-1. first one
-2. second one
-3. etc.
+1. [frontend/app/components/charts/GroupedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/GroupedBarChart.vue)
+2. [frontend/app/components/charts/TimeIntervalBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/TimeIntervalBarChart.vue)
+3. [frontend/app/components/charts/TickChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/TickChart.vue)
+4. [frontend/app/components/charts/NormalizedStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/NormalizedStackedBarChart.vue)
+5. [frontend/app/components/charts/OneDimensionalStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/OneDimensionalStackedBarChart.vue)	
+6. [frontend/app/components/charts/LinesOfCodeChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/LinesOfCodeChart.vue) ** ?? **
 
 
 ### Model Files (Database Access)
