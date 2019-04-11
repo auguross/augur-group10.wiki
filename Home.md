@@ -93,7 +93,7 @@
     
 ```
 
-## Files that are stubbed out in your repository, with comments about the use cases they are connected to. These sections may not all exist for the Zephyr project teams. Simply explain them as best you can. 
+## Files that are stubbed out in your repository, with comments about the use cases they are connected to.
 
 ### User Interface Files
 
