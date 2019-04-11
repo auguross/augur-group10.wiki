@@ -91,6 +91,23 @@
     KEY `commits_ibfk_3` (`project_id`) USING BTREE
     ) ENGINE=MyISAM AUTO_INCREMENT=1182678117 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
     
+    CREATE TABLE `projects` (
+    `id` int(11) NOT NULL AUTO_INCREMENT,
+    `url` varchar(255) DEFAULT NULL,
+    `owner_id` int(11) DEFAULT NULL,
+    `name` varchar(255) NOT NULL,
+    `description` varchar(255) DEFAULT NULL,
+    `language` varchar(255) DEFAULT NULL,
+    `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    `forked_from` int(11) DEFAULT NULL,
+    `deleted` tinyint(1) NOT NULL DEFAULT '0',
+    `updated_at` timestamp NOT NULL DEFAULT '1970-01-01 01:00:01',
+    PRIMARY KEY (`id`),
+    KEY `projects_ibfk_1` (`owner_id`) USING BTREE,
+    KEY `projects_ibfk_2` (`forked_from`) USING BTREE,
+    KEY `name` (`name`) USING BTREE
+    ) ENGINE=MyISAM AUTO_INCREMENT=114811906 DEFAULT CHARSET=utf8 ROW_FORMAT=DYNAMIC;
+
 ```
 
 ## Files that are stubbed out in your repository, with comments about the use cases they are connected to.
