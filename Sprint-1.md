@@ -115,6 +115,7 @@ KEY `name` (`name`) USING BTREE
 ### User Interface Files
 
 1. [frontend/app/components/charts/GroupedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/GroupedBarChart.vue)
+    - Use Case 3: lines 137 & 177
 2. [frontend/app/components/charts/TimeIntervalBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/TimeIntervalBarChart.vue)
 3. [frontend/app/components/charts/TickChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/TickChart.vue)
 4. [frontend/app/components/charts/NormalizedStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/NormalizedStackedBarChart.vue)
