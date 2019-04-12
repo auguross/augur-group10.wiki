@@ -29,6 +29,18 @@
 
 ```SQL
 
+-- GIT MINIMAL TABLE --
+
+CREATE TABLE `projects` (
+`id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+`name` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
+`description` varchar(256) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
+`website` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
+`recache` tinyint(1) DEFAULT '1',
+`last_modified` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
+
 CREATE TABLE `project_weekly_cache` (
 `projects_id` int(10) unsigned NOT NULL,
 `email` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
@@ -76,6 +88,8 @@ CREATE TABLE `project_annual_cache` (
 KEY `projects_id,affiliation` (`projects_id`,`affiliation`),
 KEY `projects_id,email` (`projects_id`,`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
+
+-- GHTORRENT MINIMAL TABLE --
 
 CREATE TABLE `commits` (
 `id` int(11) NOT NULL AUTO_INCREMENT,
