@@ -145,19 +145,6 @@ KEY `name` (`name`) USING BTREE
 9. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
     - Use Case 1
 
-### Model Files (Database Access)
-
-1. first one
-2. second one
-3. etc
-
-
-### Controller Files (API or other)
-
-1. first one 
-2. second one
-3. etc. 
-
 ## Describe languages you need to use, and any gaps in skills on your team. 
 
 1. Javascript: Brian, Josh
