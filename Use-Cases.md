@@ -1,32 +1,41 @@
 ## Use Case 1: Add metric for “number of clones”
 
 **Title:** Analyzing Project Popularity via Number of Clones
+
 **Description:** Community manager wants to know how popular a project is by utilizing the number of clones.
+
 **Triggers:** 
 1. Community manager visits Augur page for project
+
 **Actor(s):** Community Manager
+
 **Preconditions:** 
 1. The specified project exists.
 2. Company has a stake in the specified project.
 3. Clone data is available via GitHub API for project
 4. Community manager must have push access to the GitHub repository
+
 **Main Success Scenario (Goal):** 
 1. Community manager visits the project’s Augur page.
 2. The Augur page pulls the number of clones from the project and reports it on the Augur page.
 3. Community manager views the new “Number of Clones” metric on the Augur page.
 4. Community manager determines that the project is popular and requires more resources to be dedicated towards it.
+
 **Alternate Success Scenarios:** 
 1. Community manager visits the project’s Augur page.
 2. The Augur page pulls the number of clones from the project and reports it on the Augur page.
 3. Community manager views the new “Number of Clones” metric on the Augur page.
 4. Community manager determines that the project is unpopular and requires less resources to be dedicated towards it.
+
 **Failed End Condition(s):** 
 1. Community manager is unable to determine the project’s popularity based off of commits alone.
 2. Community manager does not have push access to the GitHub repository.
 3. Display the error where the metric would be displayed.
+
 **Extensions:** 
 1. Website or system failure during any step in the process
    a. Report failure to user and return to project home page.
+
 **Steps of Execution (Requirements): **
 1. Retrieve data from database and GitHub repository
 2. Display the retrieved data on the Augur page in a readable and productive format
