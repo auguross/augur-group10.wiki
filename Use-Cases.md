@@ -34,9 +34,9 @@
 
 **Extensions:** 
 1. Website or system failure during any step in the process
-   a. Report failure to user and return to project home page.
+a. Report failure to user and return to project home page.
 
-**Steps of Execution (Requirements): **
+**Steps of Execution (Requirements):**
 1. Retrieve data from database and GitHub repository
 2. Display the retrieved data on the Augur page in a readable and productive format
 
