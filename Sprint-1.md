@@ -137,7 +137,13 @@ KEY `name` (`name`) USING BTREE
 4. [frontend/app/components/charts/NormalizedStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/NormalizedStackedBarChart.vue)
 5. [frontend/app/components/charts/OneDimensionalStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/OneDimensionalStackedBarChart.vue)	
 6. [frontend/app/components/charts/LinesOfCodeChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/LinesOfCodeChart.vue) ** ?? **
-
+7. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
+    - Use Case 1
+    - Use Case 2
+8. [frontend/app/components/CommitsLinesPerCommitRatioCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/CommitsLinesPerCommitRatioCard.vue)
+    - Use Case 2
+9. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
+    - Use Case 1
 
 ### Model Files (Database Access)
 
