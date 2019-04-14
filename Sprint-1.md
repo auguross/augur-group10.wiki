@@ -127,8 +127,6 @@ KEY `name` (`name`) USING BTREE
 
 ## Files that are stubbed out in your repository, with comments about the use cases they are connected to.
 
-### User Interface Files
-
 1. [frontend/app/components/charts/GroupedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/GroupedBarChart.vue)
     - Use Case 3: lines 137 & 177
 2. [frontend/app/components/charts/TimeIntervalBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/TimeIntervalBarChart.vue)
