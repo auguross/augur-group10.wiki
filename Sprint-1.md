@@ -142,7 +142,7 @@ KEY `name` (`name`) USING BTREE
 5. [frontend/app/components/charts/HorizontalBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/HorizontalBarChart.vue)
     - Use Case 3: line 178
 6. [frontend/app/components/charts/OneDimensionalStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/OneDimensionalStackedBarChart.vue)
-    - Use Case 3: line 174
+    - Use Case 3: line 164
 7. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
     - Use Case 1
     - Use Case 2
