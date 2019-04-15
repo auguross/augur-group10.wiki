@@ -23,10 +23,10 @@
 
 ### ERDs
 
-##### GHTorrent_Minimal
+#### GHTorrent_Minimal:
 ![GHTorrent ERD](https://drive.google.com/uc?export=view&id=1963141CzqajkzEs2oHanCceGIZuWE2kD)
 
-#### Git_Minimal
+#### Git_Minimal:
 ![Git ERD](https://drive.google.com/uc?export=view&id=1wH1PyGReQ0LmuXT_vtrwkNfBZuedpPFD)
 
 ### DDL 
@@ -136,15 +136,17 @@ KEY `name` (`name`) USING BTREE
 2. [frontend/app/components/charts/TimeIntervalBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/TimeIntervalBarChart.vue)
     - Use Case 3: lines 137 & 179
 3. [frontend/app/components/charts/TickChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/TickChart.vue)
+    - Use Case 3: line 153
 4. [frontend/app/components/charts/NormalizedStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/NormalizedStackedBarChart.vue)
-5. [frontend/app/components/charts/OneDimensionalStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/OneDimensionalStackedBarChart.vue)	
-6. [frontend/app/components/charts/LinesOfCodeChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/LinesOfCodeChart.vue) ** ?? **
-7. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
+    - Use Case 3: line 174
+5. [frontend/app/components/charts/OneDimensionalStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/OneDimensionalStackedBarChart.vue)
+    - Use Case 3: line 174
+6. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
     - Use Case 1
     - Use Case 2
-8. [frontend/app/components/CommitsLinesPerCommitRatioCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/CommitsLinesPerCommitRatioCard.vue)
+7. [frontend/app/components/CommitsLinesPerCommitRatioCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/CommitsLinesPerCommitRatioCard.vue)
     - Use Case 2
-9. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
+8. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
     - Use Case 1
 
 ## Describe languages you need to use, and any gaps in skills on your team. 
