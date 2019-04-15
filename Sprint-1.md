@@ -139,14 +139,16 @@ KEY `name` (`name`) USING BTREE
     - Use Case 3: line 153
 4. [frontend/app/components/charts/NormalizedStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/NormalizedStackedBarChart.vue)
     - Use Case 3: line 174
-5. [frontend/app/components/charts/OneDimensionalStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/OneDimensionalStackedBarChart.vue)
+5. [frontend/app/components/charts/HorizontalBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/HorizontalBarChart.vue)
+    - Use Case 3: line 178
+6. [frontend/app/components/charts/OneDimensionalStackedBarChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/OneDimensionalStackedBarChart.vue)
     - Use Case 3: line 174
-6. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
+7. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
     - Use Case 1
     - Use Case 2
-7. [frontend/app/components/CommitsLinesPerCommitRatioCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/CommitsLinesPerCommitRatioCard.vue)
+8. [frontend/app/components/CommitsLinesPerCommitRatioCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/CommitsLinesPerCommitRatioCard.vue)
     - Use Case 2
-8. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
+9. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
     - Use Case 1
 
 ## Describe languages you need to use, and any gaps in skills on your team. 
