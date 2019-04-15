@@ -24,10 +24,10 @@
 ### ERDs
 
 ##### GHTorrent_Minimal
-![GHTorrent ERD](https://drive.google.com/file/d/1963141CzqajkzEs2oHanCceGIZuWE2kD/view?usp=sharing)
+![GHTorrent ERD](https://drive.google.com/uc?export=view&id=1963141CzqajkzEs2oHanCceGIZuWE2kD)
 
 #### Git_Minimal
-![Git ERD](https://drive.google.com/file/d/1wH1PyGReQ0LmuXT_vtrwkNfBZuedpPFD/view?usp=sharing)
+![Git ERD](https://drive.google.com/uc?export=view&id=1wH1PyGReQ0LmuXT_vtrwkNfBZuedpPFD)
 
 ### DDL 
 
