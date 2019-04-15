@@ -21,9 +21,13 @@
 
 ## Database Design
 
-### ERD
+### ERDs
 
-![ERD](./images/erd.png)
+##### GHTorrent_Minimal
+![GHTorrent ERD](https://drive.google.com/file/d/1963141CzqajkzEs2oHanCceGIZuWE2kD/view?usp=sharing)
+
+#### Git_Minimal
+![Git ERD](https://drive.google.com/file/d/1wH1PyGReQ0LmuXT_vtrwkNfBZuedpPFD/view?usp=sharing)
 
 ### DDL 
 
