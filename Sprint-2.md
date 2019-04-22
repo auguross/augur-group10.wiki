@@ -6,6 +6,10 @@
 
 [Link to Group 10's deployment environment](http://group10.tk:3333)
 
+## System Architecture Diagram 
+
+![Architecture Diagram Sprint 2](https://drive.google.com/open?id=15dMmVymJpUkSAgjgNdPMDcyRep267u2r)
+
 ## Functional Requirements
 
 ### 1. Add metric for “number of clones”
