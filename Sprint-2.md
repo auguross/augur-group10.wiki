@@ -8,7 +8,7 @@
 
 ## System Architecture Diagram 
 
-![Architecture Diagram Sprint 2](https://drive.google.com/open?id=15dMmVymJpUkSAgjgNdPMDcyRep267u2r)
+![Architecture Diagram Sprint 2](https://drive.google.com/open?id=1acpGmfKdulJXkvgLWpo7V3Zr2AJ_Ef9v)
 
 ## Functional Requirements
 
