@@ -157,6 +157,31 @@ KEY `name` (`name`) USING BTREE
 9. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
     - Use Case 1
 
+## List of the files that have been added or changed in Sprint 2
+1. [frontend/app/components/GitCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/GitCard.vue)
+    - Line 72-75 & 90 & 109 for Use case 2
+2. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
+    - Line 53 for Use case 2
+3. [frontend/app/components/charts/ClonesChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/ClonesChart.vue
+)
+    - Add file for Use case 1
+4. [frontend/app/components/charts/CommitLinesPerCommitRatioChart.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/charts/CommitLinesPerCommitRatioChart.vue)
+    - Add file for Use case 2
+5. [frontend/public/app.js](https://github.com/computationalmystic/augur-group10/blob/master/frontend/public/app.js)
+    - Add file for 
+6. [frontend/public/app.js.map](https://github.com/computationalmystic/augur-group10/blob/master/frontend/public/app.js.map)
+    - Update file
+
+## Unit tests that should be created
+### For Use Case 1
+
+### For Use Case 2
+
+### For Use Case 3
+
+
+
+
 ## Describe languages you need to use, and any gaps in skills on your team. 
 
 1. Javascript: Brian, Josh
