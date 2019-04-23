@@ -16,6 +16,8 @@ Use Case 3:
 
 ![Architecture Diagram Sprint 2](https://drive.google.com/uc?export=view&id=1acpGmfKdulJXkvgLWpo7V3Zr2AJ_Ef9v)
 
+The front end uses Vue.js. It has different files in the components folder that it loads into the template.
+
 ## Functional Requirements
 
 ### 1. Add metric for “number of clones”
