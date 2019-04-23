@@ -1,6 +1,6 @@
 # Sprint 2
 
-# Group 10 Design Document
+# Group 10 Design Document (Updated)
 
 ## Deployment Environment
 
