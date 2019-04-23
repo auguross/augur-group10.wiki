@@ -164,7 +164,9 @@ KEY `name` (`name`) USING BTREE
 9. [frontend/app/components/NumberClonesCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/NumberClonesCard.vue)
     - Use Case 1
 
+
 ## List of the files that have been added or changed in Sprint 2
+
 1. [frontend/app/components/GitCard.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/GitCard.vue)
     - Line 72-75 & 90 & 109 for Use case 2
 2. [frontend/app/components/AugurCards.vue](https://github.com/computationalmystic/augur-group10/blob/master/frontend/app/components/AugurCards.vue)
@@ -179,25 +181,32 @@ KEY `name` (`name`) USING BTREE
 6. [frontend/public/app.js.map](https://github.com/computationalmystic/augur-group10/blob/master/frontend/public/app.js.map)
     - Update file
 
+
 ## Unit tests that should be created
+
 ### For Use Case 1
-
+1. Normal running: read through the github api to check if webpage shows the right number.
 ### For Use Case 2
-
+1. Normal running: read through the github api to check if webpage shows the right nubmer.
+2. 0 commit: check that if it returns NULL, if some project has 0 commit.
 ### For Use Case 3
+1. Normal running: read through the github api to check if tooltip showed the right number.
+2. Big number check: check if the tooltip shows well if the number is very big.
+3. Decimal check: check if the tooltip shows normally if the number is a decimal.
 
 
+## Describe languages need to use 
 
+1. HTML: Brian, Josh
+    - Augur page frontend
+2. CSS: Brian, Josh
+    - Augur page frontend
+3. Python: Brian, Josh
+    - Augur backend
+4. SQL: Brian, Josh
+    - Augur database
 
-## Describe languages you need to use, and any gaps in skills on your team. 
+## Gaps in skills 
 
 1. Javascript: Brian, Josh
     - Vue.js: N/A. Experience with similar frameworks, but skill gap for Vue.js specifically
-2. HTML: Brian, Josh
-    - Augur page frontend
-3. CSS: Brian, Josh
-    - Augur page frontend
-4. Python: Brian, Josh
-    - Augur backend
-5. SQL: Brian, Josh
-    - Augur database
