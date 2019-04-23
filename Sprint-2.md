@@ -1,4 +1,10 @@
-# Sprint 2
+# Sprint 2 Progress
+
+Use Case 1:
+
+Use Case 2:
+
+Use Case 3:
 
 # Group 10 Design Document (Updated)
 
