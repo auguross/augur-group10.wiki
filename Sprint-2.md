@@ -1,10 +1,21 @@
 # Sprint 2 Progress
 
-Use Case 1: Chart is created and populated based on the response from the GET request to the GitHub API. The problem we are running into is in order to obtain the clone information from the GitHub API, the user must have push access to the repository. This could be considered a functional requirement, although it seems very impractical, but it also poses another issue related to security. Even if a user had push access to the specific repository, the GET request would have to pass either their credentials or a Personal Access Token string in the header. This poses a serious security threat as the requests are open to anyone along the path to the GitHub API servers. We need to speak more in depth about these issues with Sean or a T.A. and determine if we need to either scrap this use case or come up with a new one.
+#### Use Case 1:
+* Chart is created and populated based on the response from the GET request to the GitHub API.
+* The problem we are running into is in order to obtain the clone information from the GitHub API, the user must have push access to the repository. 
+  * This could be considered a functional requirement, although it seems very impractical, but it also poses another issue related to security. 
+  * Even if a user had push access to the specific repository, the GET request would have to pass either their credentials or a Personal Access Token string in the header. This poses a serious security threat as the requests are open to anyone along the path to the GitHub API servers. 
+* We need to speak more in depth about these issues with Sean or a T.A. and determine if we need to either scrap this use case or come up with a new one.
 
-Use Case 2: Chart is created and pulling the data from the database. The data for the chart is not properly being applied though (all numbers remain at zero even though they are trying to be modified in the computed() section). If ran inside a method and then executed in the mounted() section, the data is properly returned. But in the computed() section, it is not actually modifying the initial data set. We have tried reformatting the variables that are being modified, but either end up with "Cannot access property "additions" of type undefined" or the variables remain at the initial values provided. This may be as simple as the initial variables being immutable or not properly accessing them with the correct context.
+#### Use Case 2:
+* Chart is created and pulling the data from the database. 
+* The data for the chart is not properly being applied though (all numbers remain at zero even though they are trying to be modified in the computed() section). 
+* If ran inside a method and then executed in the mounted() section, the data is properly returned. But in the computed() section, it is not actually modifying the initial data set. We have tried reformatting the variables that are being modified, but either end up with "Cannot access property "additions" of type undefined" or the variables remain at the initial values provided.
+  * This may be as simple as the initial variables being immutable or not properly accessing them with the correct context.
 
-Use Case 3: Overall, tooltips are completely added for all of the graphs. Some of the graphs do not seem to be displaying the proper content, most likely related to how they are actually drawn using Vega-Lite.
+#### Use Case 3:
+* Overall, tooltips are completely added for all of the graphs.
+* Some of the graphs do not seem to be displaying the proper content, most likely related to how they are actually drawn using Vega-Lite.
 
 
 # Group 10 Design Document (Updated)
@@ -22,18 +33,20 @@ The front end uses Vue.js. It has different files in the components folder that 
 ## Functional Requirements
 
 ### 1. Add metric for “number of clones”
-	- System should get number of clones from GitHub API
-	- User should see number of clones on Augur page
-        - User needs push access to the specific repository (seems a little impractical).
+* System should get number of clones from GitHub API
+* User should see number of clones on Augur page
+* User needs push access to the specific repository (seems a little impractical).
+
 ### 2. Add metric for ratio between commits & lines of code per commit
-	- System should get number of commits from Augur API/GHTorrent database
-	- System should get lines of code per commit from Augur API/GHTorrent database
-	- System should calculate ratio between commits and lines of code per commit
-	- User should be able to see ratio on Augur page
-		- User should be able to view the past week, month, and year
+* System should get number of commits from Augur API/GHTorrent database
+* System should get lines of code per commit from Augur API/GHTorrent database
+* System should calculate ratio between commits and lines of code per commit
+* User should be able to see ratio on Augur page
+  * User should be able to view the past week, month, and year
+
 ### 3. Add numeric ‘tooltip’ to graphs
-	- User should be able to hover over data point to get numeric value
-	- System should make numeric values available to frontend
+* User should be able to hover over data point to get numeric value
+* System should make numeric values available to frontend
 
 ## Database Design
 
@@ -188,10 +201,12 @@ KEY `name` (`name`) USING BTREE
 ## Unit tests that should be created
 
 ### For Use Case 1
-1. Normal running: read through the github api to check if webpage shows the right number.
+1. Normal running: process Augur API to check if tooltip shows the right number.
+
 ### For Use Case 2
-1. Normal running: read through the github api to check if webpage shows the right nubmer.
-2. 0 commit: check that if it returns NULL, if some project has 0 commit.
+1. Normal running: process Augur API to check if table shows the right number.
+2. 0 commits: verify that it handles the error for zero commits (divide by zero).
+
 ### For Use Case 3
 1. Normal running: read through the github api to check if tooltip showed the right number.
 2. Big number check: check if the tooltip shows well if the number is very big.
