@@ -41,63 +41,64 @@
 
 -- GIT MINIMAL TABLE --
 
-CREATE TABLE `project_weekly_cache` (
-`projects_id` int(10) unsigned NOT NULL,
-`email` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
-`affiliation` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
-`week` tinyint(3) unsigned NOT NULL,
-`year` smallint(5) unsigned NOT NULL,
-`added` bigint(20) unsigned NOT NULL,
-`removed` bigint(20) unsigned NOT NULL,
-`whitespace` bigint(20) unsigned NOT NULL,
-`files` bigint(20) unsigned NOT NULL,
-`patches` bigint(20) unsigned NOT NULL,
-KEY `projects_id,year,affiliation` (`projects_id`,`year`,`affiliation`),
-KEY `projects_id,year,email` (`projects_id`,`year`,`email`),
-KEY `projects_id,affiliation` (`projects_id`,`affiliation`),
-KEY `projects_id,email` (`projects_id`,`email`)
+CREATE TABLE `repo_weekly_cache` (
+  `repos_id` int(10) unsigned NOT NULL,
+  `email` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `affiliation` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
+  `week` tinyint(3) unsigned NOT NULL,
+  `year` smallint(5) unsigned NOT NULL,
+  `added` bigint(20) unsigned NOT NULL,
+  `removed` bigint(20) unsigned NOT NULL,
+  `whitespace` bigint(20) unsigned NOT NULL,
+  `files` bigint(20) unsigned NOT NULL,
+  `patches` bigint(20) unsigned NOT NULL,
+  KEY `repos_id,year,affiliation` (`repos_id`,`year`,`affiliation`),
+  KEY `repos_id,year,email` (`repos_id`,`year`,`email`),
+  KEY `repos_id,affiliation` (`repos_id`,`affiliation`),
+  KEY `repos_id,email` (`repos_id`,`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
     
-CREATE TABLE `project_monthly_cache` (
-`projects_id` int(10) unsigned NOT NULL,
-`email` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
-`affiliation` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
-`month` tinyint(3) unsigned NOT NULL,
-`year` smallint(5) unsigned NOT NULL,
-`added` bigint(20) unsigned NOT NULL,
-`removed` bigint(20) unsigned NOT NULL,
-`whitespace` bigint(20) unsigned NOT NULL,
-`files` bigint(20) unsigned NOT NULL,
-`patches` bigint(20) unsigned NOT NULL,
-KEY `projects_id,year,affiliation` (`projects_id`,`year`,`affiliation`),
-KEY `projects_id,year,email` (`projects_id`,`year`,`email`),
-KEY `projects_id,affiliation` (`projects_id`,`affiliation`),
-KEY `projects_id,email` (`projects_id`,`email`)
+CREATE TABLE `repo_monthly_cache` (
+  `repos_id` int(10) unsigned NOT NULL,
+  `email` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `affiliation` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
+  `month` tinyint(3) unsigned NOT NULL,
+  `year` smallint(5) unsigned NOT NULL,
+  `added` bigint(20) unsigned NOT NULL,
+  `removed` bigint(20) unsigned NOT NULL,
+  `whitespace` bigint(20) unsigned NOT NULL,
+  `files` bigint(20) unsigned NOT NULL,
+  `patches` bigint(20) unsigned NOT NULL,
+  KEY `repos_id,year,affiliation` (`repos_id`,`year`,`affiliation`),
+  KEY `repos_id,year,email` (`repos_id`,`year`,`email`),
+  KEY `repos_id,affiliation` (`repos_id`,`affiliation`),
+  KEY `repos_id,email` (`repos_id`,`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
 
-CREATE TABLE `project_annual_cache` (
-`projects_id` int(10) unsigned NOT NULL,
-`email` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
-`affiliation` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
-`year` smallint(5) unsigned NOT NULL,
-`added` bigint(20) unsigned NOT NULL,
-`removed` bigint(20) unsigned NOT NULL,
-`whitespace` bigint(20) unsigned NOT NULL,
-`files` bigint(20) unsigned NOT NULL,
-`patches` bigint(20) unsigned NOT NULL,
-KEY `projects_id,affiliation` (`projects_id`,`affiliation`),
-KEY `projects_id,email` (`projects_id`,`email`)
+CREATE TABLE `repo_annual_cache` (
+  `repos_id` int(10) unsigned NOT NULL,
+  `email` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `affiliation` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
+  `year` smallint(5) unsigned NOT NULL,
+  `added` bigint(20) unsigned NOT NULL,
+  `removed` bigint(20) unsigned NOT NULL,
+  `whitespace` bigint(20) unsigned NOT NULL,
+  `files` bigint(20) unsigned NOT NULL,
+  `patches` bigint(20) unsigned NOT NULL,
+  KEY `repos_id,affiliation` (`repos_id`,`affiliation`),
+  KEY `repos_id,email` (`repos_id`,`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
 
-CREATE TABLE `projects` (
-`id` int(10) unsigned NOT NULL AUTO_INCREMENT,
-`name` varchar(128) COLLATE utf8mb4_unicode_ci NOT NULL,
-`description` varchar(256) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
-`website` varchar(128) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
-`recache` tinyint(1) DEFAULT '1',
-`last_modified` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
+CREATE TABLE `repos` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `projects_id` int(10) unsigned NOT NULL,
+  `git` varchar(256) COLLATE utf8mb4_unicode_ci NOT NULL,
+  `path` varchar(256) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
+  `name` varchar(256) COLLATE utf8mb4_unicode_ci DEFAULT 'NULL',
+  `added` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `status` varchar(32) COLLATE utf8mb4_unicode_ci NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=108 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci ROW_FORMAT=DYNAMIC;
 
 
 -- GHTORRENT MINIMAL TABLE --
