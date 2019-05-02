@@ -14,7 +14,5 @@ When a user, such as an open source project manager, wants to view information a
 - augur-group10/frontend/app/components/charts/OneDimensionalStackedBarChart.vue
 - augur-group10/frontend/app/components/charts/TickChart.vue
 - augur-group10/frontend/app/components/charts/TimeIntervalBarChart.vue
-- augur-group10/frontend/public/app.js
-- augur-group10/frontend/public/app.js.map
 - augur-group10/augur/datasources/githubapi/githubapi.py
 - augur-group10/augur/datasources/githubapi/routes.py
