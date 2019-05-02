@@ -4,7 +4,7 @@ When a user, such as an open source project manager, wants to view information a
 
 # Files
 
-- AugurAPI.js
+- augur-group10/frontend/app/AugurAPI.js
 - GitCard.vue
 - ClonesChart.vue
 - CommitLinesPerCommitRatioChart.vue
