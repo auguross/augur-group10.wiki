@@ -16,5 +16,7 @@ When a user, such as an open source project manager, wants to view information a
 - TimeIntervalBarChart.vue
 - app.js
 - app.js.map
+
+augur-group10/augur/datasources/githubapi/
 - githubapi.py
 - routes.py
