@@ -5,18 +5,16 @@ When a user, such as an open source project manager, wants to view information a
 # Files
 
 - augur-group10/frontend/app/AugurAPI.js
-- GitCard.vue
-- ClonesChart.vue
-- CommitLinesPerCommitRatioChart.vue
-- GroupedBarChart.vue
-- HorizontalBarChart.vue
-- NormalizedStackedBarChart.vue
-- OneDimensionalStackedBarChart.vue
-- TickChart.vue
-- TimeIntervalBarChart.vue
-- app.js
-- app.js.map
-
-augur-group10/augur/datasources/githubapi/
-- githubapi.py
-- routes.py
+- augur-group10/frontend/app/components/GitCard.vue
+- augur-group10/frontend/app/components/charts/ClonesChart.vue
+- augur-group10/frontend/app/components/charts/CommitLinesPerCommitRatioChart.vue
+- augur-group10/frontend/app/components/charts/GroupedBarChart.vue
+- augur-group10/frontend/app/components/charts/HorizontalBarChart.vue
+- augur-group10/frontend/app/components/charts/NormalizedStackedBarChart.vue
+- augur-group10/frontend/app/components/charts/OneDimensionalStackedBarChart.vue
+- augur-group10/frontend/app/components/charts/TickChart.vue
+- augur-group10/frontend/app/components/charts/TimeIntervalBarChart.vue
+- augur-group10/frontend/public/app.js
+- augur-group10/frontend/public/app.js.map
+- augur-group10/augur/datasources/githubapi/githubapi.py
+- augur-group10/augur/datasources/githubapi/routes.py
